@@ -1,20 +1,5 @@
 [
   {
-    "time_se": "2026-09-16 15:28",
-    "key": "guld",
-    "label": "Guld",
-    "from": "neutral",
-    "to": "long",
-    "price": 4394.5,
-    "unit": "$/oz",
-    "ma20": 4386.72,
-    "ma50": 4384.87,
-    "rsi": 61.85,
-    "macd_hist": 1.02,
-    "volume_ok": true,
-    "daily_trend": "up"
-  },
-  {
     "time_se": "2026-09-16 15:47",
     "key": "guld",
     "label": "Guld",
@@ -747,6 +732,21 @@
     "rsi": 51.6,
     "macd_hist": 0.14,
     "volume_ok": false,
+    "daily_trend": "down"
+  },
+  {
+    "time_se": "2026-12-11 04:47",
+    "key": "nasdaq",
+    "label": "Nasdaq US Tech 100",
+    "from": "neutral",
+    "to": "short",
+    "price": 25979.29,
+    "unit": "p",
+    "ma20": 26080.35,
+    "ma50": 26138.29,
+    "rsi": 33.86,
+    "macd_hist": -1.77,
+    "volume_ok": true,
     "daily_trend": "down"
   }
 ]
