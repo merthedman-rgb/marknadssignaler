@@ -3,22 +3,22 @@
     "label": "Guld",
     "signal": "neutral",
     "signal_since": "2026-11-18 23:59",
-    "price": 3714.2,
+    "price": 3723.4,
     "unit": "$/oz",
-    "ma20": 3721.47,
-    "ma50": 3726.35,
-    "rsi": 32.3,
-    "macd_hist": -0.93,
+    "ma20": 3714.53,
+    "ma50": 3716.02,
+    "rsi": 60.19,
+    "macd_hist": 1.55,
     "volume_ok": false,
     "daily_trend": "down",
-    "atr": 2.87,
+    "atr": 4.71,
     "stop": null,
     "target": null,
     "macro_trend": "up",
     "macro_note": "Dollarn stärks (DXY i uppåttrend) — historiskt motvind för guld.",
-    "updated_se": "2026-12-17 23:44",
-    "spot_price": 3696.38,
-    "spot_checked_se": "2026-12-17 23:44"
+    "updated_se": "2026-12-18 02:49",
+    "spot_price": 3704.83,
+    "spot_checked_se": "2026-12-18 02:49"
   },
   "omx30": {
     "label": "OMX Stockholm 30",
@@ -37,7 +37,7 @@
     "target": null,
     "macro_trend": "down",
     "macro_note": "Amerikanska 10-årsräntan faller — historiskt medvind för aktier.",
-    "updated_se": "2026-12-17 23:44"
+    "updated_se": "2026-12-18 02:49"
   },
   "nasdaq": {
     "label": "Nasdaq US Tech 100",
@@ -56,6 +56,6 @@
     "target": null,
     "macro_trend": "down",
     "macro_note": "Amerikanska 10-årsräntan faller — historiskt medvind för aktier.",
-    "updated_se": "2026-12-17 23:44"
+    "updated_se": "2026-12-18 02:49"
   }
 }
