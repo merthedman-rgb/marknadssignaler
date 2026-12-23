@@ -1,20 +1,5 @@
 [
   {
-    "time_se": "2026-09-17 21:59",
-    "key": "nasdaq",
-    "label": "Nasdaq US Tech 100",
-    "from": "neutral",
-    "to": "long",
-    "price": 29458.8,
-    "unit": "p",
-    "ma20": 29436.74,
-    "ma50": 29434.2,
-    "rsi": 59.81,
-    "macd_hist": 2.71,
-    "volume_ok": true,
-    "daily_trend": "up"
-  },
-  {
     "time_se": "2026-09-18 15:34",
     "key": "nasdaq",
     "label": "Nasdaq US Tech 100",
@@ -746,6 +731,21 @@
     "ma50": 26371.76,
     "rsi": 45.52,
     "macd_hist": 1.09,
+    "volume_ok": true,
+    "daily_trend": "down"
+  },
+  {
+    "time_se": "2026-12-23 15:44",
+    "key": "guld",
+    "label": "Guld",
+    "from": "neutral",
+    "to": "short",
+    "price": 3602.1,
+    "unit": "$/oz",
+    "ma20": 3604.47,
+    "ma50": 3612.91,
+    "rsi": 46.76,
+    "macd_hist": -0.21,
     "volume_ok": true,
     "daily_trend": "down"
   }
